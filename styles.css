@@ -1,0 +1,323 @@
+/* Global layout & typography */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f6f3fb;
+  color: #1b1024;
+}
+
+/* Top bar */
+
+.top-bar {
+  background: #ffffff;
+  border-bottom: 1px solid #d2c7e8;
+  padding: 0.9rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand-search {
+  flex: 1;
+}
+
+.search-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.75rem;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.65rem 0.9rem 0.65rem 2.2rem;
+  border-radius: 999px;
+  border: 1px solid #c0b4e1;
+  font-size: 0.95rem;
+  outline: none;
+  background: #fbf8ff;
+}
+
+.search-input:focus {
+  border-color: #7b4bc7;
+  box-shadow: 0 0 0 2px rgba(123, 75, 199, 0.15);
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.location-input {
+  padding: 0.65rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #c0b4e1;
+  font-size: 0.9rem;
+  outline: none;
+  background: #fbf8ff;
+}
+
+.location-input:focus {
+  border-color: #7b4bc7;
+  box-shadow: 0 0 0 2px rgba(123, 75, 199, 0.15);
+}
+
+/* Buttons */
+
+.btn {
+  border-radius: 999px;
+  padding: 0.55rem 1.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.primary-btn {
+  background: #7b4bc7;
+  color: #fff;
+  border-color: #7b4bc7;
+}
+
+.primary-btn:hover {
+  background: #6435b5;
+  border-color: #6435b5;
+  box-shadow: 0 8px 18px rgba(100, 53, 181, 0.25);
+}
+
+.ghost-btn {
+  background: #f6f1ff;
+  color: #4d2c83;
+  border-color: #d1c0f1;
+}
+
+.ghost-btn:hover {
+  background: #e6d8ff;
+}
+
+/* Page layout */
+
+.page {
+  max-width: 1200px;
+  margin: 1.5rem auto 3rem;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+/* Sidebar */
+
+.sidebar {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1.25rem 1rem 1.5rem;
+  border: 1px solid #d2c7e8;
+  box-shadow: 0 10px 30px rgba(38, 16, 77, 0.06);
+  position: sticky;
+  top: 76px;
+  align-self: flex-start;
+}
+
+.filter-group + .filter-group {
+  margin-top: 1.3rem;
+}
+
+.filter-title {
+  font-size: 1rem;
+  margin: 0 0 0.7rem;
+  font-weight: 700;
+  color: #29113e;
+}
+
+/* Range slider */
+
+.range-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #5d4c7c;
+}
+
+.range-wrapper input[type="range"] {
+  flex: 1;
+  accent-color: #7b4bc7;
+}
+
+/* Checkboxes */
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  color: #382555;
+  margin-bottom: 0.3rem;
+}
+
+.checkbox-row input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: #7b4bc7;
+}
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.2rem 0.75rem;
+}
+
+/* Results area */
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Job cards */
+
+.job-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  background: #e5c5eb;
+  border-radius: 18px;
+  padding: 1.3rem 1.3rem 1.1rem;
+  border: 2px solid #29113e;
+  box-shadow: 0 10px 28px rgba(27, 8, 45, 0.12);
+}
+
+.job-main {
+  flex: 1;
+}
+
+.job-header {
+  margin-bottom: 0.6rem;
+}
+
+.job-title {
+  font-size: 1.4rem;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.job-body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.job-subtitle {
+  font-size: 0.95rem;
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+}
+
+.placeholder-lines {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #37214a;
+}
+
+/* Job actions */
+
+.job-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+  min-width: 150px;
+}
+
+.bookmark {
+  border-radius: 50%;
+  border: 2px solid #29113e;
+  width: 36px;
+  height: 36px;
+  background: #f1d4ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.bookmark:hover {
+  background: #e2b9ff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(25, 7, 43, 0.3);
+}
+
+/* Responsive tweaks */
+
+@media (max-width: 960px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    order: 2;
+  }
+
+  .results {
+    order: 1;
+  }
+
+  .job-card {
+    flex-direction: column;
+  }
+
+  .job-actions {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .top-bar-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .top-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .job-body {
+    grid-template-columns: 1fr;
+  }
+}

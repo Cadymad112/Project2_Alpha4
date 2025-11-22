@@ -1,0 +1,272 @@
+/* Reset-ish */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #ffffff;
+  color: #141218;
+}
+
+/* Top navigation bar */
+
+.top-nav {
+  border-bottom: 2px solid #000;
+  background: #ffffff;
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Image logo */
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 60px;
+  width: auto;
+  display: block;
+}
+
+/* Search bar */
+
+.nav-search {
+  position: relative;
+  flex: 1;
+  max-width: 520px;
+  margin: 0 1.5rem;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.55rem 0.9rem 0.55rem 2.3rem;
+  border-radius: 999px;
+  border: none;
+  background: #e4e2e8;
+  font-size: 0.9rem;
+}
+
+/* Buttons */
+
+.btn {
+  border-radius: 999px;
+  padding: 0.55rem 1.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease, color 0.15s ease;
+}
+
+.nav-signin {
+  background: #d4d1d8;
+}
+
+.nav-signin:hover {
+  background: #c3bfc9;
+  transform: translateY(-1px);
+}
+
+/* Page layout */
+
+.page {
+  max-width: 1100px;
+  margin: 1.75rem auto 3rem;
+  padding: 0 1.5rem 2.5rem;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin: 0 0 1.8rem;
+  letter-spacing: 0.04em;
+  text-shadow: 0 3px 4px rgba(0, 0, 0, 0.18);
+}
+
+/* Main profile area */
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(280px, 1fr);
+  gap: 2.25rem;
+  align-items: start;
+}
+
+/* Company banner */
+
+.company-banner {
+  display: grid;
+  grid-template-columns: 0.7fr 1.6fr 0.7fr;
+  background: #f3f3f3;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.banner-side {
+  background: #d3d2d4;
+}
+
+.banner-center {
+  padding: 2.1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.company-logo-circle {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 7px solid #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #555;
+}
+
+.company-wordmark {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+/* Summary card */
+
+.company-summary {
+  background: #ffffff;
+  padding: 1.5rem 1.4rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.summary-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.4rem;
+}
+
+.summary-label {
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+}
+
+.summary-description {
+  background: #ffbdfb;
+  padding: 1rem 1.1rem;
+  border-radius: 16px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Project section */
+
+.project-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(230px, 0.9fr);
+  gap: 2rem;
+  align-items: center;
+  margin-top: 2.3rem;
+}
+
+/* Project details card */
+
+.project-card {
+  background: #ffbdfb;
+  border-radius: 20px;
+  padding: 1.5rem 1.7rem;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+}
+
+.project-row {
+  display: grid;
+  grid-template-columns: 1.3fr 2fr;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.project-label {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.project-line {
+  height: 2px;
+  background: #000000;
+  width: 100%;
+}
+
+/* Apply button */
+
+.apply-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.apply-btn {
+  background: #d8d5da;
+  color: #111;
+  padding-inline: 2.6rem;
+  border-radius: 18px;
+  box-shadow: 0 0 18px 4px rgba(181, 125, 245, 0.9);
+}
+
+.apply-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 24px 7px rgba(181, 125, 245, 1);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .project-section {
+    grid-template-columns: 1fr;
+  }
+
+  .apply-wrapper {
+    justify-content: flex-start;
+  }
+
+  .nav-inner {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .nav-search {
+    order: 3;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Discord Job Board</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-search">
+        <div class="search-group">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="text"
+            class="search-input"
+            value="Discord"
+            aria-label="Search by company or role"
+          />
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <input
+          type="text"
+          class="location-input"
+          placeholder="Search by location"
+          aria-label="Search by location"
+        />
+        <button class="btn primary-btn">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page">
+    <aside class="sidebar">
+      <div class="filter-group">
+        <h2 class="filter-title">Price Range</h2>
+        <div class="range-wrapper">
+          <span>0k</span>
+          <input type="range" min="0" max="100" value="60" />
+          <span>100k</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h2 class="filter-title">Position Type</h2>
+        <label class="checkbox-row">
+          <input type="checkbox" /> Internship
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" /> Full-Time
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" /> Part-Time
+        </label>
+      </div>
+
+      <div class="filter-group">
+        <h2 class="filter-title">Job Type</h2>
+        <label class="checkbox-row">
+          <input type="checkbox" /> Full Stack
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" /> Front End
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" /> Back End
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" /> Software Dev
+        </label>
+      </div>
+
+      <div class="filter-group">
+        <h2 class="filter-title">Languages</h2>
+        <div class="checkbox-grid">
+          <label class="checkbox-row">
+            <input type="checkbox" /> C
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" /> Python
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" /> C#
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" /> Java
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" /> HTML
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" /> Swift
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" /> Ruby
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" /> Rust
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    <main class="results">
+      <!-- Job Card 1 -->
+      <article class="job-card">
+        <div class="job-main">
+          <header class="job-header">
+            <h2 class="job-title">Discord Support Moderator</h2>
+          </header>
+          <div class="job-body">
+            <div class="job-column">
+              <h3 class="job-subtitle">Applicable Skills</h3>
+              <p class="placeholder-lines">
+                Community management • Conflict resolution • Ticketing tools<br />
+                Written communication • User safety • Incident reporting
+              </p>
+            </div>
+            <div class="job-column">
+              <h3 class="job-subtitle">Overview</h3>
+              <p class="placeholder-lines">
+                Help keep Discord communities safe and welcoming by reviewing
+                reports, enforcing server guidelines, and escalating sensitive
+                issues to internal teams.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="job-actions">
+          <button class="bookmark" aria-label="Save job">
+            &#128278;
+          </button>
+          <button class="btn ghost-btn">Upload Résumé</button>
+          <button class="btn primary-btn">Apply Now</button>
+        </div>
+      </article>
+
+      <!-- Job Card 2 -->
+      <article class="job-card">
+        <div class="job-main">
+          <header class="job-header">
+            <h2 class="job-title">Senior Discord Campaign Director</h2>
+          </header>
+          <div class="job-body">
+            <div class="job-column">
+              <h3 class="job-subtitle">Applicable Skills</h3>
+              <p class="placeholder-lines">
+                Campaign strategy • Stakeholder management • Analytics<br />
+                Social media • Creative direction • Budget ownership
+              </p>
+            </div>
+            <div class="job-column">
+              <h3 class="job-subtitle">Overview</h3>
+              <p class="placeholder-lines">
+                Lead end-to-end Discord marketing campaigns, collaborate with
+                cross-functional teams, and grow brand presence through
+                data-driven storytelling.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="job-actions">
+          <button class="bookmark" aria-label="Save job">
+            &#128278;
+          </button>
+          <button class="btn ghost-btn">Upload Résumé</button>
+          <button class="btn primary-btn">Apply Now</button>
+        </div>
+      </article>
+
+      <!-- Job Card 3 -->
+      <article class="job-card">
+        <div class="job-main">
+          <header class="job-header">
+            <h2 class="job-title">Discord Staff Software Engineer</h2>
+          </header>
+          <div class="job-body">
+            <div class="job-column">
+              <h3 class="job-subtitle">Applicable Skills</h3>
+              <p class="placeholder-lines">
+                Distributed systems • Backend architecture • API design<br />
+                Mentorship • Code review • Performance optimization
+              </p>
+            </div>
+            <div class="job-column">
+              <h3 class="job-subtitle">Overview</h3>
+              <p class="placeholder-lines">
+                Architect and build highly scalable services that power Discord’s
+                core experience while guiding technical direction across teams.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="job-actions">
+          <button class="bookmark" aria-label="Save job">
+            &#128278;
+          </button>
+          <button class="btn ghost-btn">Upload Résumé</button>
+          <button class="btn primary-btn">Apply Now</button>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

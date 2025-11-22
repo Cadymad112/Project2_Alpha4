@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Transclarent – Landing Page</title>
+  <link rel="stylesheet" href="landing-page.css" />
+</head>
+<body>
+  <!-- MAIN CARD -->
+  <div class="landing-card">
+    <!-- Top navigation -->
+    <header class="top-bar">
+      <div class="brand">TRANSLARENT</div>
+
+      <nav class="nav-pills">
+        <a href="#about-modal" class="pill">About</a>
+        <a href="#network-modal" class="pill">Networking</a>
+        <a href="#search-anchor" class="pill">Search</a>
+        <a href="#profile-modal" class="pill">Profile</a>
+      </nav>
+
+      <button class="burger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Hero section -->
+    <main>
+      <section class="hero">
+        <h1 class="hero-title">TRANSLARENT</h1>
+        <p class="hero-subtitle">Your Professional Community</p>
+        <a href="#login-modal" class="btn-primary">Log In</a>
+      </section>
+
+      <!-- Top search bar -->
+      <section class="primary-search">
+        <div class="primary-search-inner">
+          <button class="primary-tab primary-tab-active">Search</button>
+          <button class="primary-tab">Company</button>
+          <div class="primary-search-spacer"></div>
+          <div class="primary-search-icon">🔍</div>
+        </div>
+      </section>
+
+      <!-- Bottom white section -->
+      <section id="search-anchor" class="bottom-section">
+        <!-- Left search card -->
+        <div class="search-card">
+          <div class="search-tabs">
+            <button class="search-tab search-tab-active">Personal</button>
+            <button class="search-tab">Company</button>
+          </div>
+
+          <div class="search-card-inner">
+            <div class="secondary-search">
+              <span class="secondary-label">Search</span>
+              <div class="secondary-spacer"></div>
+              <span class="secondary-icon">🔍</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right illustration placeholder -->
+        <div class="illustration">
+          <div class="illustration-circle"></div>
+          <div class="illustration-people">
+            <div class="figure"></div>
+            <div class="figure figure-mid"></div>
+            <div class="figure"></div>
+          </div>
+          <div class="speech speech-left"></div>
+          <div class="speech speech-right"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- =======================
+       MODALS (POPUPS)
+       ======================= -->
+
+  <!-- Log In Modal -->
+  <div id="login-modal" class="modal">
+    <div class="modal-panel login-panel">
+      <a href="#" class="modal-close">×</a>
+      <h2 class="modal-title center">Log In</h2>
+
+      <form class="login-form">
+        <label>
+          Email/Phone number
+          <input type="text" />
+        </label>
+
+        <label>
+          Password
+          <input type="password" />
+        </label>
+
+        <a href="#" class="forgot-link">Forgot Password</a>
+
+        <button type="button" class="btn-primary modal-btn-full">
+          Log In
+        </button>
+
+        <p class="signup-text">
+          Not a member?
+          <a href="#">Sign Up Now</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Networking Modal -->
+  <div id="network-modal" class="modal">
+    <div class="modal-panel networking-panel">
+      <a href="#" class="modal-close">×</a>
+      <h2 class="modal-title">Networking</h2>
+      <p class="modal-body">
+        This is where real connections happen. Our platform gives you direct access
+        to industry leaders, recruiters, and professionals who can open doors to
+        exciting opportunities. Whether you're looking to grow your network, find
+        mentors, or connect with top companies, this space is built to help you
+        reach the right people and take the next step in your career.
+      </p>
+
+      <div class="testimonial-row">
+        <div class="avatar-block">
+          <div class="avatar avatar-blue"></div>
+          <div class="avatar-label">Mr. X</div>
+        </div>
+        <div class="avatar-block">
+          <div class="avatar avatar-pink"></div>
+          <div class="avatar-label">Mr. Y</div>
+        </div>
+      </div>
+
+      <p class="testimonial-text">
+        “This platform completely changed the way I approached networking. As a
+        student, I always felt overlooked on bigger sites, but here I was able to
+        connect with professionals who actually responded and offered guidance.”
+      </p>
+    </div>
+  </div>
+
+  <!-- About Modal -->
+  <div id="about-modal" class="modal">
+    <div class="modal-panel about-panel">
+      <a href="#" class="modal-close">×</a>
+      <h2 class="modal-title center">About Us</h2>
+      <p class="modal-body">
+        Our platform is designed to be a smarter, more student-focused alternative
+        to LinkedIn. We make it easier for students and recent graduates to
+        connect with employers, showcase their skills, and discover real job
+        opportunities without all the noise. Whether you're looking for internships,
+        your first career step, or just building your professional network, our goal
+        is to simplify the process and give students the edge they need to succeed.
+      </p>
+    </div>
+  </div>
+
+  <!-- Profile Modal (simple placeholder) -->
+  <div id="profile-modal" class="modal">
+    <div class="modal-panel profile-panel">
+      <a href="#" class="modal-close">×</a>
+      <h2 class="modal-title center">Profile</h2>
+      <p class="modal-body center">
+        Profile tools coming soon. Here you’ll be able to customize your student
+        profile, add experience, and highlight the work you’re proud of.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

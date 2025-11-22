@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="resume.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- TOP BAR -->
+    <header class="top-bar">
+      <!-- Logo area – replace the text with your actual logo image if you want -->
+      <div class="logo">
+        <!-- Example: <img src="your-logo.png" alt="Company Logo" class="logo-img" /> -->
+        <span class="logo-mark">◆</span>
+        <span class="logo-text">Job Portal</span>
+      </div>
+
+      <div class="top-spacer"></div>
+
+      <!-- Username first, then Log Out -->
+      <div class="user-actions">
+        <div class="username-pill">
+          *YOUR USERNAME*
+        </div>
+        <button class="logout-btn" type="button">LOG OUT</button>
+      </div>
+    </header>
+
+    <div class="layout">
+
+      <!-- LEFT SIDEBAR -->
+      <aside class="sidebar">
+        <nav class="nav">
+          <a href="#" class="nav-link">Quick Resume</a>
+          <a href="#" class="nav-link">Contact</a>
+          <a href="#" class="nav-link">Education</a>
+          <a href="#" class="nav-link active">Skills</a>
+          <a href="#" class="nav-link">Questions</a>
+          <a href="#" class="nav-link">History</a>
+          <a href="#" class="nav-link">Standard Res</a>
+          <a href="#" class="nav-link">Doc</a>
+          <a href="#" class="nav-link">Res Builder</a>
+          <a href="#" class="nav-link">Designer</a>
+          <a href="#" class="nav-link">Interview Help</a>
+          <a href="#" class="nav-link">Questions</a>
+          <a href="#" class="nav-link">Etiquette</a>
+        </nav>
+
+        <button class="job-search-btn" type="button">
+          <span>JOB SEARCH</span><br />
+          <span>HOMEPAGE</span><br />
+          <span>HELP</span>
+        </button>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="content">
+        <section class="resume-card">
+
+          <!-- Header of card -->
+          <header class="resume-header">
+            <h1>*Your Resume*</h1>
+            <div class="you-card">
+              <span class="you-label">*YOU*</span>
+            </div>
+          </header>
+
+          <!-- LEFT: Skills -->
+          <section class="skills-card">
+            <div class="skills-header">
+              <span class="search-icon">🔍</span>
+              <span class="skills-title">CS</span>
+            </div>
+
+            <div class="skills-body">
+              <h2>Pro. Languages</h2>
+              <p>Python</p>
+              <p>Java</p>
+
+              <div class="level-group">
+                <label>
+                  <span class="dot dot-empty"></span>
+                  Beginner
+                </label>
+                <label>
+                  <span class="dot dot-empty"></span>
+                  Proficient
+                </label>
+                <label>
+                  <span class="dot dot-filled"></span>
+                  Expert
+                </label>
+              </div>
+
+              <p>Debugging</p>
+              <p>Algorithm</p>
+            </div>
+          </section>
+
+          <!-- CENTER: placeholder “internships” card -->
+          <section class="center-card">
+            <h2>Recommended Opportunities</h2>
+            <p>• Front-End Internship – 2025 Summer</p>
+            <p>• Software Dev Co-op – Part-Time</p>
+            <p>• CS Research Assistant – On-Campus</p>
+            <p class="center-note">Upload your résumé to see more matches.</p>
+          </section>
+
+          <!-- RIGHT: User info -->
+          <section class="info-card">
+            <h2>UserName:</h2>
+            <p>*YOUR USERNAME*</p>
+
+            <h2>Email:</h2>
+            <p>*YOUR EMAIL*</p>
+
+            <h2>Phone Number:</h2>
+            <p>*YOUR NUMBER*</p>
+
+            <h2>Name:</h2>
+            <p>*YOUR NAME*</p>
+
+            <h2>Bio:</h2>
+            <p>*DESCRIPTION OF YOUR JOB EXPERIENCE*</p>
+          </section>
+
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
